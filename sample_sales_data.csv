@@ -1,0 +1,11 @@
+id,date,product,category,segment,region,units,price,discount,total,profit,channel,rating,feedback
+TXN-2001,2024-12-15,"Ultra HD Smart 4K TV 55""",Electronics,Consumer,North Zone,12,489.00,10%,5281.20,1531.50,Online Store,4.8,"Vibrant 4K HDR display and smooth Google TV UI"
+TXN-2002,2024-12-14,"Noise-Cancelling Wireless Headphones",Electronics,Consumer,East Zone,25,149.00,8%,3427.00,1028.10,Retail Partner,4.7,"Superb ANC and deep bass with long battery life"
+TXN-2003,2024-12-12,"Inverter Refrigerator Double Door",Home Appliances,Corporate,South Zone,8,620.00,5%,4712.00,1319.30,Direct Dealer,4.6,"Quiet inverter motor and rapid cooling freeze"
+TXN-2004,2024-12-10,"Ergonomic Mesh Office Chair",Furniture & Office,Corporate,West Zone,15,185.00,8%,2553.00,689.30,Corporate B2B,4.5,"Great lumbar support for all-day office comfort"
+TXN-2005,2024-12-08,"Front Load Smart Washing Machine",Home Appliances,Home Office,North Zone,7,510.00,10%,3213.00,899.60,Online Store,4.6,"Low water usage and quiet hygiene steam wash"
+TXN-2006,2024-12-05,"Curved Gaming Monitor 34"" 144Hz",Electronics,Consumer,Central Zone,10,380.00,8%,3496.00,1013.80,Retail Partner,4.8,"Immersive ultrawide curve with silky 144Hz"
+TXN-2007,2024-12-03,"Pure Air HEPA Room Purifier",Home Appliances,Home Office,East Zone,14,175.00,10%,2205.00,617.40,Online Store,4.4,"Reduced airborne dust and pet dander within hours"
+TXN-2008,2024-11-28,"Dual-Motor Height Adjustable Desk",Furniture & Office,Corporate,North Zone,6,395.00,5%,2251.50,607.90,Corporate B2B,4.7,"Whisper quiet height adjustment with 4 memory slots"
+TXN-2009,2024-11-25,"Men's Water-Resistant Winter Parka",Fashion & Apparel,Consumer,South Zone,22,89.00,15%,1664.30,466.00,Online Store,4.5,"Warm thermal insulation and waterproof outer shell"
+TXN-2010,2024-11-20,"Solid Oak Executive Study Desk",Furniture & Office,Home Office,West Zone,5,340.00,5%,1615.00,436.00,Direct Dealer,4.4,"Heavy genuine oak finish, sturdy and easy to clean"
